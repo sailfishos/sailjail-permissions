@@ -29,8 +29,9 @@ include /etc/sailjail/permissions/Internet.permission
 # Sync profiles and manual syncing of folders.
 include /etc/sailjail/permissions/Synchronization.permission
 
-# Sign emails with GnuPG
+# Sign emails with GnuPG or RNP
 include /etc/sailjail/permissions/GnuPG.permission
+include /etc/sailjail/permissions/RNP.permission
 
 # Global address list
 dbus-user.talk org.sailfishos.easdaemon
