@@ -1,5 +1,6 @@
 # -*- mode: sh -*-
 dbus-user.own com.jolla.voicecall.ui
+dbus-system.own com.jolla.voicecall.ui
 dbus-user.own com.nokia.telephony.callhistory
 
 dbus-system.talk org.nemomobile.provisioning
