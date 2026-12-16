@@ -1,0 +1,12 @@
+# -*- mode: sh -*-
+
+# x-sailjail-translation-catalog =
+# x-sailjail-translation-key-description =
+# x-sailjail-description = RNP cryptographic engine
+# x-sailjail-translation-key-long-description =
+# x-sailjail-long-description = Use cryptographic operations with RNP
+
+# the public and private keyring managed by RNP is stored there.
+mkdir     ${HOME}/.rnp
+whitelist ${HOME}/.rnp
+noblacklist ${HOME}/.rnp
