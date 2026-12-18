@@ -161,6 +161,7 @@ net none
 ### device info
 private-etc hw-release
 whitelist /usr/share/ssu/board-mappings.d
+whitelist /usr/share/csd/settings.d
 
 ### security filters
 caps.drop all
